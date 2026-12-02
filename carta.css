@@ -1,0 +1,300 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+body{
+    background-image:url(/ERY/fondo.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #090909;
+    color: #D4AF37;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #c5bca9;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+
+.contenedor {
+    margin-top: 130px;
+    perspective: 1000px;
+}
+
+
+
+.sobre {
+    position: relative;
+    width: 350px;
+    height: 230px;
+    background-color: #C69A43;
+    border-radius: 4px;
+}
+
+
+
+.carta {
+    position: absolute;
+    width: 310px;
+    height: 200px;
+    background-color: #FFF8E7;
+    left: 20px;
+    top: 10px;
+    z-index: 1;
+    transition: transform 1s ease;
+    overflow: hidden;
+    border-radius: 3px;
+}
+
+.contenido {
+    padding: 70px;
+    color: #292016;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.contenido h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.contenido p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.contenido h3 {
+    font-family: 'Playfair Display', serif;
+    color: #A67C28;
+    margin-top: 10px;
+}
+
+
+.pestaña {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+
+    border-left: 175px solid transparent;
+    border-right: 175px solid transparent;
+    border-top: 125px solid #E0B84F;
+
+    transform-origin: top;
+    transition: transform 0.8s ease;
+    z-index: 5;
+}
+
+
+
+.lado {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    z-index: 3;
+}
+
+.izquierdo {
+    left: 0;
+    border-left: 175px solid #D4AF37;
+    border-top: 115px solid transparent;
+    border-bottom: 115px solid transparent;
+}
+
+.derecho {
+    right: 0;
+    border-right: 175px solid #B8860B;
+    border-top: 115px solid transparent;
+    border-bottom: 115px solid transparent;
+}
+
+
+
+.frente {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+
+    border-left: 175px solid transparent;
+    border-right: 175px solid transparent;
+    border-bottom: 125px solid #C69A43;
+
+    z-index: 4;
+}
+
+
+
+.sello {
+    position: absolute;
+    top: 90px;
+    left: 152px;
+
+    width: 46px;
+    height: 46px;
+
+    background-color: #171717;
+    color: #D4AF37;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+    z-index: 6;
+    transition: opacity 0.5s;
+}
+
+
+
+.sobre.abierto .solapa {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.sobre.abierto .sello {
+    opacity: 0;
+}
+
+.sobre.abierto .carta {
+    transform: translateY(-160px);
+    height: 280px;
+    overflow-y: auto;
+    z-index: 2;
+}
+
+.sobre.abierto .contenido {
+    opacity: 1;
+    transition-delay: 0.6s;
+}
+
+
+
+button {
+    margin-top: 70px;
+    padding: 14px 35px;
+
+    background-color: transparent;
+    border: 1px solid #D4AF37;
+    color: #D4AF37;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #D4AF37;
+    color: black;
+    transform: scale(1.05);
+}
+
+.instruccion {
+    margin-top: 15px;
+    font-size: 11px;
+    color: #aaa;
+}
+
+.mensaje{
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+
+@media (max-width: 900px) {
+
+    .contenedor {
+        width: 90%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: clamp(25px, 7vw, 36px);
+    }
+
+    h2 {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+    .contenedor {
+        width: 92%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+}

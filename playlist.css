@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+
+
+
+body{
+    background-image:url(/ERY/BTS.png);
+    background-size:100%;
+    background-position: center -85px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.playlist {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-top: 100px;
+}
+
+.disco {
+    position: absolute;
+    width: 450px;
+    height: 600px;
+    object-fit: contain;
+    left: 450px;
+    top: -65ppx;
+    z-index: 1;
+    animation: girar 8s linear infinite;
+}
+
+.playlist iframe {
+    position: relative;
+    z-index: 2;
+}
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+
+
+@media (max-width: 900px) {
+
+    .contenedor {
+        width: 90%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: clamp(25px, 7vw, 36px);
+    }
+
+    h2 {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+    .contenedor {
+        width: 92%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+}
