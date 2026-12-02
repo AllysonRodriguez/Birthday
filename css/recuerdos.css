@@ -20,7 +20,7 @@ img, video, iframe {
     max-width: 100%;
 }
 body{
-    background-image:url(/ERY/MYheart.gif);
+    background-image:url(../ERY/MYheart.gif);
     background-size:auto;
     background-position: center;
     background-repeat: no-repeat;
