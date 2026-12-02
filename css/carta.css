@@ -20,7 +20,7 @@ img, video, iframe {
     max-width: 100%;
 }
 body{
-    background-image:url(./ERY/fondo.gif);
+    background-image:url(/css/fondo.gif);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
